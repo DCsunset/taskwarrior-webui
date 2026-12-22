@@ -12,7 +12,7 @@
   "license": "GPL-3.0-or-later",
   "dependencies": {
     "@koa/router": "^9.0.1",
-    "koa": "^2.13.0",
+    "koa": "^3.3.1",
     "koa-bodyparser": "^4.3.0",
     "koa-logger": "^3.2.1",
     "koa-qs": "^3.0.0",
